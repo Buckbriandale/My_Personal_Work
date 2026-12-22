@@ -10,8 +10,8 @@ ticker_order = [
 ]
 
 # Define the time period
-start_date = "2021-9-01"
-end_date = "2026-8-02"
+start_date = "2022-1-01"
+end_date = "2026-12-02"
 
 # Download data
 data = yf.download(
